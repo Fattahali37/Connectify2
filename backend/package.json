@@ -6,8 +6,8 @@
   "scripts": {
     "test": "jest --coverage --detectOpenHandles",
     "test:watch": "jest --watch",
-    "start": "nodemon server.js",
-    "run-node": "node server.js"
+    "start": "node init && nodemon server.js",
+    "run-node": "node init && node server.js"
   },
   "jest": {
     "testEnvironment": "node",
